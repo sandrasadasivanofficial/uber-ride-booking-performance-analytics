@@ -27,7 +27,6 @@ Using Python, SQL, and Power BI, this project follows an end-to-end data analyti
 | Data Preparation      | Power Query                     |
 | Development Tools     | Jupyter Notebook, VS Code, Git, GitHub |
 
-
 ## Project Workflow
 
 ### 1. Data Inspection
@@ -70,6 +69,7 @@ Using Python, SQL, and Power BI, this project follows an end-to-end data analyti
 - Used DAX measures, slicers, and interactive dashboard features.
 
 ## Key Insights
+
 - Achieved an overall booking completion rate of approximately 62.21%.
 - Driver cancellations accounted for approximately 18% of bookings.
 - Auto recorded approximately 37K bookings and 11.7M in revenue.
@@ -91,9 +91,9 @@ Highlights revenue distribution, vehicle performance, and ride-related trends.
 
 Explores ride demand patterns and location-based booking insights.
 
-
 ## Repository Structure
 
+```text
 Uber_Project/
 │
 ├── 1_Data_Inspection/
@@ -120,7 +120,7 @@ Uber_Project/
 │   └── Ride demand & location insights.png
 │
 └── README.md
-
+```
 
 ## Conclusion
 
