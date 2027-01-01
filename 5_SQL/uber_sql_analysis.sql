@@ -454,7 +454,7 @@ FROM uber
 LIMIT 10;
 
 
--- 12. CREATE OR UPDATE VIEWS
+-- 11. CREATE OR UPDATE VIEWS
 -------------------------------
 
 -- Create or update a view containing booking details
